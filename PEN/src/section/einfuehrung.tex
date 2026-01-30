@@ -1,0 +1,149 @@
+\section{Einführung}
+\subsection{Grundlagen}
+
+\begin{wrapfigure}{l}{0.36\textwidth}
+    \includegraphics[width=0.34\textwidth]{../Bilder/Einfuehrung_KraeftebilanzPendel.png}
+    \caption{Wirkende Kräfte am Fadenpendel}
+\end{wrapfigure}
+
+Bevor auf gekoppelte Pendel eingegangen werden kann, müssen zuvor die grundlegenden Prinzipien eines einzelnen Fadenpendels geklärt werden.
+Dabei hängt an einem Faden bzw. einer Stange der Länge \(l\) eine Masse \(m\).
+Lenkt man die Masse nun um den Winkel \(\varphi\) aus, so schwingt das gesamte System um den Aufhängungspunkt des Fadens.
+Diese Schwingung entsteht durch die als rücktreibende Kraft wirkende tangentiale Komponente Gewichtskraft. 
+    \begin{align*}
+        F_r = F_{tan} = m \cdot g \cdot \sin( \varphi )
+    \end{align*}
+Die radiale Komponente der Gewichtskraft hingegen wird vollständig durch den Faden und in Folge dessen durch den Aufhängepunkt aufgenommen. \\
+
+Stellt man für das Pendel nun das Kräftegleichgewicht auf, so erhält man folgende Gleichung \lbrack1\rbrack{}:
+    \begin{align*}
+        m \cdot \ddot{s} = -F_r = - m \cdot g \cdot \sin( \varphi )
+    \end{align*}
+Mit \(s(t) = l \cdot \varphi(t)\), erhält man eine Differentialgleichung für den Winkel \(\varphi\) \lbrack1\rbrack{}:
+    \begin{align*}
+        m \cdot \ddot{s} = m \cdot l \cdot \ddot{\varphi} = - m \cdot g \cdot \sin( \varphi )
+    \end{align*}
+    \begin{align*}
+        \ddot{\varphi} + \frac{g}{l} \cdot \sin (\varphi) = 0
+    \end{align*}
+Mithilfe der Kleinwinkelnäherung \(\sin(x) \approx x\) erhält man folgende DGL erster Ordnung \lbrack1\rbrack{}:
+    \begin{align*}
+        \ddot{\varphi} + \frac{g}{l} \cdot \varphi = 0
+    \end{align*}
+Die Lösung dieser DGL lautet \lbrack1\rbrack{}:
+    \begin{align*}
+        \varphi(t)=\varphi_0 \cdot \cos(\omega_0 \cdot t) + \frac{\dot{\varphi_0}}{\omega_0} \cdot \sin(\omega_0 \cdot t)
+    \end{align*}
+    \begin{align*}
+        \omega_0 = \sqrt{\frac{g}{l}}
+    \end{align*}
+
+Mit dem, bis jetzt erlangten, Vorwissen kann nun näher auf die gekoppelten Pendel eingegangen werden.
+
+\begin{wrapfigure}{l}{0.52\textwidth}
+    \includegraphics[width=0.5\textwidth]{../Bilder/Einfuehrung_Schematisch_GekoppeltePendel.png}
+    \caption{Schematische Darstellung zweier gekoppelter Pendel}
+\end{wrapfigure}
+
+
+Zwei identische Fadenpendel werden nun mit einer Feder, mit der Federkonstanten D, verbunden.
+Diese Feder wird in unterschiedlichen Abständen L zum Aufhängepunkt der Pendel angebracht.
+Die Kopplung K verändert sich mit unterschiedlichem Abstand L bzw. D.
+Aufgrund dieser Feder kann nun ein Energieaustausch zwischen den beiden Pendeln stattfinden, woraus unterschiedliche Schwingungszustände resultieren. \lbrack2\rbrack{}
+\\
+\\
+Es existieren für dieses System drei verschiedenen Schwingungsfälle mit unterschiedlichen Anfangsbedingungen \lbrack2\rbrack{}:
+
+
+\textbf{1. Gleichsinnige Schwingung}
+
+Beide Pendel schwingen mit gleicher Amplitude und gleichphasig 
+\begin{align*}
+    \varphi_1(t)=\varphi_2(t)
+\end{align*}
+Anfangsbedingungen: 
+\begin{align*}
+    \varphi_1(0)=\varphi_2(0)\quad,\quad \dot{\varphi}_1(0)=\dot{\varphi}_2(0)
+\end{align*}
+Aufgrund dessen, dass die Pendel mit gleicher Frequenz und derselben Phase schwingen, hat die Feder keinen Einfluss auf die Schwingung und jedes Pendel schwingt für sich.
+Deshalb kann eine Kreisfrequenz wie beim einfachen Fadenpendel angenommen werden \lbrack2\rbrack{}:
+\begin{align*}
+    \omega_{gl}=\omega_0=\sqrt{\frac{g}{l}}
+\end{align*}
+
+\textbf{2. Gegensinnige Schwingung}
+
+Beide Pendel schwingen mit gleicher Amplitude und gegenphasig 
+\begin{align*}
+    \varphi_1(t)=-\varphi_2(t)
+\end{align*}
+Anfangsbedingungen: 
+\begin{align*}
+    \varphi_1(0)=-\varphi_2(0)\quad,\quad \dot{\varphi}_1(0)=-\dot{\varphi}_2(0)
+\end{align*}
+Die rücktreibende Kraft, welche die Gewichtskraft der Masse hervorgerufen wird, wird nun durch die Federkraft ergänzt und verstärkt. \(\rightarrow \omega_{geg}>\omega_{gl}\)
+Für \(\omega_{geg}\) gilt \lbrack2\rbrack{}:
+\begin{align*}
+    \omega_{geg}=\sqrt{\frac{g}{l}+\frac{2D}{m}\left(\frac{L}{l} \right)^2}
+\end{align*}
+
+\textbf{3. Schwebung}
+
+allgemein gilt:
+\begin{align*}
+    \varphi_1(t)\neq \varphi_2(t)
+\end{align*}
+Anfangsbedingungen:
+\begin{align*}
+    \varphi_1(0)=\varphi_0 \quad ; \quad \varphi_2(0)=0 \qquad , \qquad \dot{\varphi}_1(0)=0 \quad ; \quad \dot{\varphi}_2(0)=0
+\end{align*}
+
+Hierbei überlagern sich zwei Schwingungen mit gleichen Amplituden und ``ungefähr'' gleichen Frequenzen \(\omega_{gl}\approx\omega_{geg}\).
+So entsteht eine Schwingung, deren Amplitude sich langsam periodisch ändert. Diese Schwingung wird dann Schwebung genannt \lbrack2\rbrack{}.
+
+\begin{wrapfigure}{l}{0.52\textwidth}
+    \includegraphics[width=0.5\textwidth]{../Bilder/Einfuehrung_Schwingungen_Schwebung.png}
+    \caption{Darstellung einer Schwebung und ihrer Fundamentalschwingungen}
+\end{wrapfigure}
+
+Die Kreisfrequenz der Überlagerungschwingung berechnet sich aus dem Mittelwert der Einzelfrequenzen \lbrack2\rbrack{}:
+\begin{align*}
+    \omega_{II}=\frac{\omega_{gl}+\omega_{geg}}{2} \rightarrow T_{II}=\frac{2 \cdot T_{gl} \cdot T_{geg}}{T_{gl}+T_{geg}}
+\end{align*}
+Die Schwebungsdauer \(T_S\) berechnet sich wie folgt:
+\begin{align*}
+    T_S=\frac{2\pi}{\omega_{gl}-\omega_{geg}} \rightarrow T_S=\frac{T_{gl} \cdot T_{geg}}{T_{gl}-T_{geg}}
+\end{align*}
+\\
+\\
+\\
+Die Schwebung kommt nur aufgrund der Kopplungsfeder zustande. Verändert man den Abstand L zum Aufhängepunkt bzw. die Federkonstante D, 
+so hat dies Einfluss auf Schwebungsdauer und Kreisfrequenz der Überlagerungsschwingung.
+Um die Kopplung nun charakterisieren zu können, wird der Kopplungsgrad eingeführt, welchen es in zwei Ausführungen gibt \lbrack2\rbrack{}:
+
+\textbf{1. Dynamischer Kopplungsgrad}
+
+Der dynamische Kopplungsgrad ist abhängig von den Schwingungsdauern der gekoppelten Pendel und berechnet sich wie folgt \lbrack2\rbrack{}:
+\begin{align*}
+    K=\frac{T_{gl}^2-T_{geg}^2}{T_{gl}^2+T_{geg}^2}
+\end{align*} 
+
+\textbf{2. Statischer Kopplungsgrad}
+
+Der statische Kopplungsgrad setzt sich rein aus dem Aufbau des Pendels zusammen und berechnet sich wie folgt \lbrack2\rbrack{}:
+\begin{align*}
+    \hat{K} = \frac{L^2 \cdot D}{L^2 \cdot D + l \cdot m \cdot g}
+\end{align*}
+
+\subsection{Versuchsaufbau}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{../Bilder/Einfuehrung_Schematisch_GekoppeltePendel.png}
+    \caption{Schematischer Versuchsaufbau}
+\end{figure}
+
+
+Die beiden Pendel bestehen aus je einer Pendelmasse m = 1 kg, die an einer starren kugelgelagerten Pendelstange befestigt sind.
+Die Pendel sind mit einer Feder gekoppelt. Der Abstand L (Drehachse - Befestigungspunkt der Feder) kann variiert werden. \\
+Außerdem sind die Pendel an je einem Potentiometer aufgehängt, welche sich bei der Schwingung mitdrehen und dadurch die elektronische Messdatenerfassung ermöglichen.

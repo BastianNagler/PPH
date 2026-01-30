@@ -1,0 +1,189 @@
+\section{Versuchsdurchführung und Auswertung}
+
+\subsection{Energiesatz}
+
+Die Energiebilanz lässt sich wie folgt aufstellen: 
+
+\begin{align*}
+    &e \cdot U = E_p - W_A = h \cdot \frac{c}{\lambda} - W_A \\
+    &W_A = h \cdot \frac{c}{\lambda} - e \cdot U
+\end{align*}
+
+Bei diesem Versuch stellen wir den Bezug zwischen Welle und Teilchen her. 
+Dies gelingt uns durch das Plancksche Wirkungsquantum.
+Dieses beschreibt den Energiegehalt eines Photons. 
+Licht ist eine elektromagnetische Welle aus Photonen. 
+Die Energie des Lichtes ändert sich mit der Frequenz. 
+Diese Formel stellt also einen Bezug zwischen Welle und Teilchen her und ist somit die Grundlage des „Welle–Teilchen–Dualismus“.
+
+\subsection{Spannung–Frequenz–Diagramm}
+
+Die Hg-Lampe wird eingeschaltet und ca. 10 min in Betrieb genommen.
+Erst dann hat die Hg-Lampe ihren Betriebszustand erreicht. 
+Danach wird bei einem festen Abstand unterschiedliche Interferenzfilter auf der Fotozelle angebracht. 
+Die Blende des Interferenzfilters wird geöffnet und danach kurz gewartet, damit sich die Spannung am Multimeter einstellen kann. 
+Diese Spannung wird dann notiert. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{../Bilder/Spannung_Frequenz.png}
+    \caption{Spannung–Frequenz–Diagramm}
+\end{figure}
+
+\begin{table}[H]
+    \centering
+    \begin{tabularx}{\textwidth}{Y Y Y Y Y Y}
+        \toprule
+        &1&2&3&4&5\\
+        \midrule
+        \(\lambda \text{ in nm}\)& 366 & 405 & 436 & 546 & 578 \\
+        \(U_g \text{ in V}\)& 1,815 & 1,489 & 1,264 & 0,778 & 0,678 \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Messwerte der Spannung–Wellenlänge–Abhängigkeit }
+\end{table}
+
+Wir erhalten durch Messungen die obigen Messwerte für die Spannung.
+Die Wellenlängen der Filter ist vorab vom Hersteller bestimmt worden und mit einem Fehler angegeben.
+Daraus lässt sich nun wie folgt die Frequenz bestimmen:
+\begin{align*}
+    f = \frac{c}{\lambda} \\
+\end{align*}
+Da dies eine indirekte Messung darstellt wird eine Fehlerfortpflanzung benötigt:
+\begin{align*}
+    \Delta f = \left| \frac{\partial f}{\partial \lambda} \right| \cdot \Delta \lambda = \frac{c}{\lambda^2} \cdot \Delta \lambda
+\end{align*}
+Auch die Spannung unterliegt einem Fehler, welcher sich wie folgt berechnet:
+\begin{align*}
+    \Delta U = U \cdot 0,005 V + 0,003 V
+\end{align*}
+\\
+\\
+\\
+Daraus ergibt sich nun folgende Tabelle: 
+\begin{table}[H]
+    \centering
+    \begin{tabularx}{\textwidth}{Y Y Y Y Y Y}
+        \toprule
+        &1&2&3&4&5\\
+        \midrule
+        \(f \text{ in THz}\)& 820 & 740 & 688 & 549 & 519 \\
+        \(\Delta f \text{in THz}\)& 15 & 10 & 8 & 6 & 5 \\ 
+        \(U_g \text{ in V}\)& 1,82 & 1,49 & 1,26 & 0,778 & 0,678 \\
+        \(\Delta U_g \text{ in V}\)& 0,015 & 0,015 & 0,010 & 0,007 & 0,007 \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Messwerte der Spannung–Frequenz–Abhängigkeit }
+\end{table}
+Nun werden alle Messdaten in das obige Diagramm eingetragen und ein linearer Fit durch die Messdaten gelegt.
+
+Vergleicht man nun eine allgemeine Geradengleichung mit der Gleichung der Gegenfeldmethode
+\begin{align*}
+    y = mx +b \qquad e \cdot U = h \cdot f - W_A
+\end{align*}
+erkennt man, dass die Steigung der Fitgeraden das Plancksche Wirkungsquantum darstellt.
+
+Das Plancksche Wirkungsquantum kann man nun wie folgt per Steigungsdreieck berechnet werden
+\begin{align*}
+    h = e \cdot \frac{\Delta U}{\Delta f} = 1,602176565 \cdot 10^{-19} \cdot \frac{1,815 V - 1,264 V }{(820 - 688) \cdot 10^{12}} = 6,688 \cdot 10^{-34} Js
+\end{align*}
+Der absoulte Fehler dieser Berechnung beträgt:
+\begin{align*}
+    \Delta h =\; & \left| \frac{d}{dU_1} h \right| \cdot \Delta U_1 + \left| \frac{d}{dU_2} h \right| \cdot \Delta U_2 + \left| \frac{d}{df_1} h \right| \cdot \Delta f_1 + \left| \frac{d}{df_2} h \right| \cdot \Delta f_2 =\\
+    =\; & \left| \frac{-e}{f_2 - f_1} \right| \cdot \Delta U_1 + \left| \frac{e}{f_2 - f_1} \right| \cdot \Delta U_2 + \left| \frac{e \cdot (U_2 - U_1)}{(f_2 - f_1)^2} \right| \cdot \Delta f_1 + \left| \frac{e \cdot (U_2 - U_1)}{(f_2 - f_1)^2} \right| \cdot \Delta f_2 =\\
+    =\; & 0,3 \cdot 10^{-34} Js
+\end{align*}
+
+Nach Rundung folgt daraus für das gemessene Plancksche Wirkungsquantum:
+\begin{align*}
+    h = 6,7 \pm 0,3 \cdot 10^{-34} Js
+\end{align*}
+
+Nun wird unser berechneter Wert mit dem Wert aus der Literatur verglichen.
+\begin{align*}
+    h=6,626 \cdot 10^{-34} Js
+\end{align*}
+Es lässt sich somit folgern, dass die Messung des Planckschen Wirkungsquantum mit der Gegenfeldmethode relativ genau ist und das richtige Ergebnis erzielt.
+
+\subsection{Grenzfrequenz}
+
+Die Grenzfrequenz lässt sich einfach bestimmen. Diese ist nämlich der Schnittpunkt des Graphen mit der X-Achse.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{../Bilder/Grenzfrequenz.png}
+    \caption{Grenzfrequenz im Diagramm}
+\end{figure}
+
+In unserem Fall beträgt die Grenzfrequenz \(f_{grenz} \approx 345 THz\)
+Ablesefehler werden in diesem Fall vernachlässigt.
+Diese Frequenz gibt an, ab welcher Wellenlänge eine elektromagnetische Welle Elektronen aus einem Material herauslösen kann. 
+Diese variiert von Material zu Material. 
+Unterschreitet das Licht diesen Wert, so kann kein Elektron aus den Atomen herausgelöst werden und es tritt keine Emission auf. 
+Überschreitet das Licht diesen Wert, so dient die überschüssige Energie der Beschleunigung des Elektrons und es tritt Emission auf.
+
+\subsection{Austrittsarbeit}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{../Bilder/Austrittsarbeit.png}
+    \caption{Austrittsarbeit im Diagramm}
+\end{figure}
+
+In unserem Fall beläuft sich die Austrittsarbeit auf \(\approx -1,3 V \) \\
+\(\rightarrow W_A = \left| U \cdot e \right| = 2,083 \cdot 10^{-19} Js\) (Ablesefehler werden vernachlässigt)
+
+Jedoch wird dieser Wert durch die sogenannten Kontaktpotentiale verfälscht und liefert deshalb kein aussagekräftiges Ergebnis. 
+
+Die Austrittsarbeit beschreibt die Energie, die notwendig ist um ein Elektron aus seiner Bahn zu lösen.
+Diese variiert von Material zu Material.
+
+\subsection{Variation des Abstandes}
+
+Die Messung geschieht mit dem selben Interferenzfilter, allerdings bei variierendem Abstand.
+\begin{table}[H]
+    \centering
+    \begin{tabularx}{\textwidth}{Y Y Y Y Y Y}
+        \toprule
+        &1&2&3&4&5\\
+        \midrule
+        Abstand in cm& 0 & 5 & 10 & 15 & 20 \\
+        U in V& 0,675 & 0,593 & 0,520 & 0,523 & 0,549 \\ 
+        \bottomrule
+    \end{tabularx}
+    \caption{Messwerte der Abstandsabhängigkeit}
+\end{table}
+\begin{align*}
+    \bar{m} =& (\sum_{n = 1}^{5} U_n ) \cdot \frac{1}{5} = 0,566 V\\
+    \Delta U_{max}=& 0,109V
+\end{align*}
+Die Messergebnisse hier sind eher unerwartet, da die Gegenspannung eigentlich nicht von der Entfernung, sondern nur von der Frequenz des einfallenden Lichtes abhängt. 
+
+Es kann sich hierbei allerdings nur um Messungenauigkeiten handeln, da die maximale Abweichung der Spannung zum Mittelwert der Spannungen nur ca. 0,1 V beträgt. 
+
+Im Nachhinein wird klar, dass eine Messung mit dem Farbfilter mit 366 nm Wellenlänge genauer gewesen wäre, da hier die Messfehler einen geringeren relativen Fehler darstellen würden.
+
+\subsection{Spektren}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../Bilder/Spektren.png}
+    \caption{Messung der Spektren der Hg-Lampe}
+\end{figure}
+
+Aus der Grafik können durch Ablesen einige Peaks der Wellenlängen abgelesen werden.
+
+\begin{table}[H]
+    \centering
+    \begin{tabularx}{\textwidth}{Y Y Y Y Y Y}
+        \toprule
+        &1&2&3&4&5\\
+        \midrule
+        \(\lambda \text{ in nm}\)& 365 & 405 & 435 & 547 & 578 \\
+        \(\lambda_{Filter} \text{ in nm}\)& 365\(\pm 5\) & 405\(\pm 5\) & 436\(\pm 5\) & 546\(\pm 5\) & 578\(\pm 5\) \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Vergleich der Wellenlängen der Hg-Lampe und der Filter}
+\end{table}
+
+Beim Vergleich der Wellenlängen der Hg-Lampe ohne Filter, mit den Wellenlängen der Filter, fällt auf, dass diese ziemlich genau übereinstimmen.

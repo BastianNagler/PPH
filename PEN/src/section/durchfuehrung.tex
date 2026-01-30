@@ -1,0 +1,343 @@
+\section{Versuchsdurchführung}
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|l|l|}
+        \hline
+        Größen, Fehler und Konstanten &  \\
+        \hline
+        Länge des Pendels l: & 970 mm \\
+        Fehler \(\Delta\) l: & 5 mm \\
+        Ausdehnung der Feder x: & 297 mm\\
+        Fehler \(\Delta\) x: & 1 mm\\
+        Schwingungsdauer der Feder: & 1,09 s\\
+        Fehler \(\Delta\) T: & 0,1 s\\
+        \hline
+    \end{tabular}
+    \caption{Messwerte aus manuellen Messungen}
+\end{table}
+Im folgenden werden die Schwingungsdauern der unterschiedlichen Schwingungen wie folgt bestimmt:
+Anhand der genauen Daten im Excelsheet werden die Extrem - bzw. Nullwerte bestimmt und dadurch die Differenz ausgerechnet, um die Ungenauigkeit möglichst zu verringern.
+Außerdem wird dazu immer die Schwingungsdauer über 10 Perioden abgelesen und dann die Schwingungsdauer einer Einzelschwingung berechnet. 
+Dies ist möglich, da es sich um eine periodische, harmonische Schwingung handelt.
+ 
+
+\subsection{Ermittlung der Schwingungsdauern}
+
+\subsubsection{Bestimmung von \(T_{einzel}\) der Einzelschwingung}
+\textbf{1. Experimentell}
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/Einzelschwingung.png}
+    \caption{Einzelschwingung}
+\end{figure}
+Aus der Zeitdifferenz von zehn Schwingungen
+\begin{align*}
+    \Delta T_{10}=25,55 s \pm 10ms - 5,75 s \pm 10ms = 19,8s \pm 20ms
+\end{align*}
+Lässt sich auf die einzelne Schwingung zurückrechnen:
+\begin{align*}
+    T_{einzel}=\frac{19,8s \pm 20ms}{10}=1,980s \pm 2ms
+\end{align*}
+\textbf{2. Rechnerisch}
+
+Die Schwingungsdauer lässt sich wie folgt berechnen:
+\begin{align*}
+    T_{einzel}=\frac{2\pi}{\omega_0}=\frac{2\pi}{\sqrt{\frac{g}{l}}}=\frac{2\pi}{\sqrt{\frac{9,81\frac{m}{s^2}}{0,97m}}}=1,976s
+\end{align*}
+Da es sich hierbei um eine indirekte Messung handelt, ist eine Fehlerfortpflanzungsberechnung notwendig: 
+\begin{align*}
+    \Delta T_{einzel} = \left\lvert \frac{d}{dl} \cdot T_{einzel} \right\rvert \cdot \Delta l = \left\lvert \frac{\pi}{\sqrt{gl}} \right\rvert \cdot \Delta l = \left\lvert \frac{\pi}{\sqrt{9,81 \frac{m}{s^2} \cdot 0,97m}} \right\rvert \cdot 0,005m = 0,0051s = 5,1 ms
+\end{align*}
+Daraus folgt für die Schwingungsdauer \(T_{einzel}\):\\
+\(T_{einzel}=1,976s \pm 6 ms\)
+ 
+
+\subsubsection{Bestimmung von \(T_{gl}\) der gleichsinnigen Schwingung}
+\textbf{1. Experimentell} (ausführlich anhand \(L = 200 mm\))
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/Gleichschwingung.png}
+    \caption{Gleichsinnige Schwingung}
+\end{figure}
+Aus der Zeitdifferenz von zehn Schwingungen
+\begin{align*}
+    \Delta T_{10}=23 s \pm 10 ms - 3,25 s \pm 10 ms = 19,75 s \pm 20ms
+\end{align*}
+Lässt sich auf die einzelne Schwingungsdauer zurückrechnen:
+\begin{align*}
+    T_{gl,200}=\frac{19,75 s \pm 20ms}{10}=1,975 s \pm 2 ms
+\end{align*}
+analog für \(L\) = \\
+400: \(T_{gl,400} = \frac{31,21 s \pm 10ms - 11,51 s \pm 10 ms}{10} = 1,97 s \pm 2ms\)\\
+600: \(T_{gl,600} = \frac{22,88 s \pm 10ms - 3,15 s \pm 10ms}{10} = 1,973 s \pm 2ms\)\\
+800: \(T_{gl,800} = \frac{25,35 s \pm 10ms - 5,6 s \pm 10ms}{10} = 1,975 s \pm 2ms\)\\
+Daraus kann ein Mittelwert erstellt werden, welcher \(T_{gl}\) besser beschreiben sollte:
+\begin{align*}
+    T_{gl}=\frac{1,975s+1,97s+1,973s+1,975s}{4}=1,973s \pm 2ms
+\end{align*}
+\textbf{2. Rechnerisch}
+
+Die Schwingungsdauer lässt sich wie folgt berechnen:
+\begin{align*}
+    T_{gl}=\frac{2\pi}{\omega_{gl}}=\frac{2\pi}{\sqrt{\frac{g}{l}}}=\frac{2\pi}{\sqrt{\frac{9,81\frac{m}{s^2}}{0,97m}}}s=1,976s
+\end{align*}
+Aus dieser Formel ist ersichtlich, dass \(T_{gl}\) unabhängig von \(L\) ist.\\
+Da es sich hierbei um eine indirekte Messung handelt, ist eine Fehlerfortpflanzungsberechnung notwendig: 
+\begin{align*}
+    \Delta T_{gl,200} = \left\lvert \frac{d}{dl} \cdot T_{gl} \right\rvert \cdot \Delta l = \left\lvert \frac{\pi}{\sqrt{gl}} \right\rvert \cdot \Delta l = \left\lvert \frac{\pi}{\sqrt{9,81 \frac{m}{s^2} \cdot 0,97m}} \right\rvert \cdot 0,005m = 0,0051s = 5,1 ms
+\end{align*}
+Daraus folgt für die Schwingungsdauer \(T_{gleich}\):\\
+\(T_{gl}=1,976s \pm 6 ms\)
+ 
+
+\subsubsection{Bestimmung von \(T_{geg}\) der gegensinnigen Schwingung}
+\textbf{1. Experimentell} (ausführlich anhand \(L = 200 mm\))
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/Gegenschwingung200.png}
+    \caption{Gegensinnige Schwingung für L = 200 mm}
+\end{figure}
+Aus der Zeitdifferenz von zehn Schwingungen
+\begin{align*}
+    \Delta T_{10}=24,65 s \pm 10ms - 5,2 s \pm 10ms = 19,45 s \pm 20ms
+\end{align*}
+Lässt sich auf die einzelne Schwingungsdauer zurückrechnen:
+\begin{align*}
+    T_{geg,200}=\frac{19,45 s \pm 20ms}{10}=1,945 s \pm 2ms
+\end{align*}
+analog für \(L\) = \\
+400: \(T_{geg,400} = \frac{22,18 s \pm 10ms - 3,56 s \pm 10ms}{10} = 1,862 s \pm 2ms\)\\
+600: \(T_{geg,600} = \frac{21,5 s \pm 10ms - 3,87 s \pm 10ms}{10} = 1,763 s \pm 2ms\)\\
+800: \(T_{geg,800} = \frac{20,06 s \pm 10ms - 3,52 s \pm 10ms}{10} = 1,654 s \pm 2ms\)
+
+\textbf{2. Rechnerisch}
+
+Die Schwingungsdauer lässt sich wie folgt berechnen:
+\begin{align*}
+    &T_{geg,200}=\frac{2\pi}{\omega_{geg}}=\frac{2\pi}{\sqrt{\frac{g}{l}+\frac{2D}{m}\left(\frac{L}{l}\right)^2}}=\frac{2\pi}{\sqrt{\frac{9,81}{0,97}+\frac{2 \cdot 3,30 }{1}\left(\frac{0,2}{0,97}\right)^2}}s=1,949 s
+\end{align*}
+Da es sich hierbei um eine indirekte Messung handelt, ist eine Fehlerfortpflanzungsberechnung notwendig: 
+
+\begin{align*}
+    &\Delta T_{geg}=\left\lvert \frac{d}{dl} \cdot T_{geg} \right\rvert \cdot \Delta l + \left\lvert \frac{d}{dD} \cdot T_{geg} \right\rvert \cdot \Delta D + \left\lvert \frac{d}{dL} \cdot T_{geg} \right\rvert \cdot \Delta L = \\
+    &= \left\lvert \frac{\pi \cdot \left( gml + 4DL^2 \right)}{ m \cdot \left( \frac{g}{l} + \frac{2DL^2}{m \cdot l^2} \right)^\frac{3}{2} \cdot l^3} \right\rvert \cdot \Delta l + \left\lvert \frac{2 \pi}{\sqrt{ \frac{g}{l} + \frac{2 D L^2 }{m l^2}}} \right\rvert \cdot \Delta D + \left\lvert \frac{4 \pi D L}{l^2 m \left( \frac{2 D L^2}{l^2 m} + \frac{g}{l}\right)^\frac{3}{2}} \right\rvert \cdot \Delta L = \\
+    &= \left\lvert \frac{\pi \cdot \left( 9,81 \cdot 1 \cdot 0,97 + 4 \cdot 3,3 \cdot 0,2^2 \right)}{ 1 \cdot \left( \frac{9,81}{0,97} + \frac{2\cdot 3,3 \cdot 0,2^2}{1 \cdot 0,97^2} \right)^\frac{3}{2} \cdot 0,97^3} \right\rvert \cdot 0,005 + \left\lvert \frac{2 \pi}{\sqrt{ \frac{9,81}{0,97} + \frac{2 \cdot 3,3 \cdot 0,2^2 }{1 \cdot 0,97^2}}} \right\rvert \cdot 0,05 \\ 
+    &+ \left\lvert \frac{4 \pi \cdot 3,3 \cdot 0,2}{0,97^2 \cdot 1 \left( \frac{2 \cdot 3,3 \cdot 0,2^2}{0,97^2 m} + \frac{9,81}{0,97}\right)^\frac{3}{2}} \right\rvert \cdot  0,005 = 0,104 s
+\end{align*}
+Daraus folgt für die Schwingungsdauer \(T_{geg,200}\):\\
+\(T_{geg,200}=1,949 s \pm 0,104 s\)\\
+Nach der Rundung gilt:\\
+\(T_{geg,200}=1,95 s \pm 0,15 s\)
+
+analog für \(L\) = \\
+400: \(T_{geg,400} = 1,88 s \pm 0,15 s\)\\
+600: \(T_{geg,600} = 1,8 s\pm 0,1 s\)\\
+800: \(T_{geg,800} = 1,6 s\pm 0,1 s\)
+ 
+
+\subsubsection{Bestimmung von \(T_S\) der Schwebung}
+\textbf{1. Experimentell} (ausführlich anhand \(L = 200 mm\))
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{../Bilder/Schwebung.png}
+    \caption{Schwebung für \(L = 200 mm\)}
+\end{figure}
+\(T_S\) kann abgelesen werden, indem die Zeitdifferenz zweier Minima der ``großen'' Amplitude betrachtet wird.
+\begin{table}[H]
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        L&linkes Pendel&rechtes Pendel&arith. Mittelwert\\
+        \hline
+        200 mm&126,97 s&127,89 s&127,43 s\\
+        400 mm&36,32 s&35,44 s&35,88 s\\
+        600 mm&16,93 s&16,95 s&16,94 s\\
+        800 mm&9,94 s&9,86 s&9,90 s\\
+        \hline
+    \end{tabular}
+\end{table}
+Hierbei ist allerdings zu beachten, dass diese Messung sehr grob geschieht, da aus dem Graphen ``geschätzt'' werden muss, wann die Schwebungsperiode endet bzw. beginnt. 
+Dies liegt daran, dass keine Extrem- bzw. Nullstellen genau bestimmt werden können aufgrund der höherfrequenten Schwingung, welche der Schwebung unterliegt.
+
+\textbf{2. Rechnerisch}
+
+Die Schwebungsdauer \(T_S\) lässt sich wie folgt berechnen:
+\begin{align*}
+    T_S=\frac{T_{gl} \cdot T_{geg}}{T_{gl} - T_{geg}}
+\end{align*}
+Da es sich hierbei um eine indirekte Messung handelt, ist eine Fehlerfortpflanzungsberechnung notwendig: 
+\begin{align*}
+    \Delta T_S = \left\lvert \frac{d}{dT_{gl}} \cdot T_S \right\rvert \cdot \Delta T_{gl} + \left\lvert \frac{d}{dT_{geg}} \cdot T_S \right\rvert \cdot \Delta T_{geg} = \frac{T_{geg}^2}{\left(T_{gl}-T_{geg}\right)^2} \cdot \Delta T_{gl} + \frac{T_{gl}^2}{\left(T_{geg}-T_{gl}\right)^2} \cdot \Delta T_{geg}
+\end{align*}
+Daraus folgt für die Schwebungdauer \(T_S\): \\
+L= \\
+200: \(T_S= 150 s \pm 900 s\)\\
+400: \(T_S= 39 s \pm 45 s\)\\
+600: \(T_S= 20 s \pm 14 s\)\\
+800: \(T_S= 8 s \pm 3 s\)
+ 
+
+\subsubsection{Bestimmung von \(T_{II}\) der Schwebung}
+\textbf{1. Experimentell}
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/Schwebung.png}
+    \caption{Schwebung}
+\end{figure}
+Bei \(T_{II}\) handelt es sich um die Schwingungsdauer der hochfrequenten Schwingung, welche der Schwebung zugrunde liegt.
+Aus der Zeitdifferenz von zehn Schwingungen
+\begin{align*}
+    \Delta T_{10}=23,62 s \pm 10ms - 4,02 s \pm 10ms = 19,6s \pm 20ms
+\end{align*}
+Lässt sich auf die einzelne Schwingung zurückrechnen:
+\begin{align*}
+    T_{II,200}=\frac{19,8s \pm 20ms}{10}=1,960s \pm 2ms
+\end{align*}
+Analog für L=\\
+400: \(T_{II,400} = \frac{25 s \pm 10ms - 5,8 s \pm 10ms}{10} = 1,920 s \pm 2ms\)\\
+600: \(T_{II,600} = \frac{23,38 s \pm 10ms - 5,72 s \pm 10ms}{10} = 1,766 s \pm 2ms\)\\
+800: \(T_{II,800} = \frac{22,53 s \pm 10ms - 5,47 s \pm 10ms}{10} = 1,706 s \pm 2ms\)
+
+\textbf{2. Rechnerisch}
+
+Die Schwingungsdauer \(T_{II}\) lässt sich wie folgt berechnen:
+\begin{align*}
+    T_{II,200}=\frac{2 T_{gl} T_{geg}}{T_{gl}+T_{geg}}=\frac{2 \cdot 1,976s \cdot 1,949s}{1,976s + 1,949s} = 1,962s
+\end{align*}
+Da es sich hierbei um eine indirekte Messung handelt, ist eine Fehlerfortpflanzungsberechnung notwendig: 
+\begin{align*}
+    &\Delta T_{II} = \left\lvert \frac{d}{dT_{gl}} \cdot T_{II} \right\rvert \cdot \Delta T_{gl} + \left\lvert \frac{d}{dT_{geg}} \cdot T_{II} \right\rvert \cdot \Delta T_{geg} = \\
+    &= \frac{T_{geg}^2}{\left(T_{gl}+T_{geg}\right)^2} \cdot \Delta T_{gl} + \frac{T_{gl}^2}{\left(T_{geg}+T_{gl}\right)^2} \cdot \Delta T_{geg} = \\
+    &= \frac{(1,949s)^2}{\left(1,976s+1,949s\right)^2} \cdot 0,006s + \frac{(1,976s)^2}{\left(1,976s+1,949s\right)^2} \cdot 0,15s  =0,04 s
+\end{align*}
+Daraus folgt für die Schwingungsdauer \(T_{II,200}\):\\
+\(T_{II,200}=1,96s \pm 0,04 s\)
+
+Analog für L=\\
+400: \(1,93 s \pm 0,03 s\)\\
+600: \(1,88 s \pm 0,03 s\)\\
+800: \(1,77 s \pm 0,04 s\)
+
+\subsection{Bestimmung des Kopplungsgrades}
+
+\subsubsection{Statischer Kopplungsgrad}
+Der statische Kopplungsgrad berechnet sich allgemein wie folgt:
+\begin{align*}
+    \hat{K} = \frac{L^2 \cdot D}{L^2 \cdot D + l \cdot m \cdot g} = \frac{L^2 \cdot 3,3}{L^2 \cdot 3,3 + 0,97 \cdot 1 \cdot 9,81}
+\end{align*}
+Da dies eine indirekte Messung darstellt, ist eine Fehlerrechnung notwendig: 
+\begin{align*}
+    &\Delta \hat{K} = \left\lvert \frac{d}{dL} \cdot \hat{K} \right\rvert \cdot \Delta L + \left\lvert \frac{d}{dD} \cdot \hat{K} \right\rvert \cdot \Delta D + \left\lvert \frac{d}{dl} \cdot \hat{K} \right\rvert \cdot \Delta l = \\
+    &= \frac{2DmglL}{\left(D \cdot L^2 + gml\right)^2} \cdot \Delta L + \frac{gL^2ml}{\left(D \cdot L^2 + gml\right)^2} \cdot \Delta D + \frac{DgL^2m}{\left(D \cdot L^2 + gml\right)^2} \cdot \Delta l
+\end{align*}
+Daraus ergibt sich für die unterschiedlichen Abstände L:
+\begin{align*}
+    &\hat{K}_{200} = 0,014 \pm 0,001 \\
+    &\hat{K}_{400} = 0,053 \pm 0,003\\
+    &\hat{K}_{600} = 0,111 \pm 0,004\\
+    &\hat{K}_{800} = 0,182 \pm 0,005
+\end{align*}
+
+\subsubsection{Dynamischer Kopplungsgrad}
+Der dynamische Kopplungsgrad berechnet sich allgemein wie folgt:
+\begin{align*}
+    K = \frac{T_{gl}^2-T_{geg}^2}{T_{gl}^2+T_{geg}^2}
+\end{align*}
+Da dies eine indirekte Messung darstellt, ist eine Fehlerrechnung notwendig: 
+\begin{align*}
+    \Delta K = \left\lvert \frac{dK}{dT_{gl}}\right\rvert \cdot \Delta T_{gl} + \left\lvert \frac{dK}{dT_{geg}}\right\rvert \cdot \Delta T_{geg} = \frac{4T_{gl}T_{geg}^2}{\left(T_{gl}^2+T_{geg}^2\right)^2} \cdot \Delta T_{gl} + \frac{4T_{geg}T_{gl}^2}{\left(T_{gl}^2+T_{geg}^2\right)^2} \cdot \Delta T_{geg}
+\end{align*}
+Daraus folgt für den dynamischen Kopplungsgrad K mit den berechneten Werten:
+\begin{align*}
+    K_{200} = 0,01 \pm 0,08\\
+    K_{400} = 0,05 \pm 0,09\\
+    K_{600} = 0,09 \pm 0,06\\
+    K_{800} = 0,21 \pm 0,07\\
+\end{align*}
+Daraus folgt für den dynamischen Kopplungsgrad K mit den experimentellen Werten:
+\begin{align*}
+    K_{200} = 0,016 \pm 0,003\\
+    K_{400} = 0,059 \pm 0,003\\
+    K_{600} = 0,114 \pm 0,003\\
+    K_{800} = 0,176 \pm 0,003\\
+\end{align*}
+
+\subsection{Bestimmung der Federkonstante \(D\) auf zwei unterschiedliche Arten}
+
+\subsubsection{Ruhelagen}
+Wird die Ruhelage der Feder ohne ein Gewicht und die Ruhelage der Feder mit angehängtem Gewicht verglichen, so kann daraus die Federkonstante \(D\) bestimmt werden.\lbrack1\rbrack{}
+Die Masse  \(m\) beträgt hier 0,1 kg.\lbrack2\rbrack{}
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        &Oberster Punkt Feder & Unterster Punkt Feder & Länge Feder\\
+        \hline
+        Ohne Gewicht & 750 mm \(\pm 2 mm\) & 560 mm \(\pm 2 mm\)& 190 mm \(\pm 2 mm\)\\
+        Mit Gewicht & 750 mm \(\pm 2 mm\)& 263 mm \(\pm 2 mm\)& 487 mm \(\pm 2 mm\)\\
+        \hline
+        Differenz & & & 297 mm \(\pm 4 mm\)\\
+        \hline
+    \end{tabular}
+    \caption{Messwerte der Federbestimmung über Ruhelagen}
+\end{table}
+Die Gewichtskraft des Massestücks wirkt hier als die Federkraft, woraus folgt:\lbrack1\rbrack{}
+\begin{align*}
+    F_{Gewichtskraft}=&F_{Federkraft} \\
+    D \cdot \Delta x =& m \cdot g \\
+    D =& \frac{m \cdot g}{\Delta x}=\frac{0,1 kg \cdot 9,81 \frac{m}{s^2}}{0,297 m} = 3,30 \frac{N}{m}
+\end{align*}
+Da dies eine indirekte Messung darstellt, ist eine Fehlerberechnung nötig:
+\begin{align*}
+    \Delta D = \left\lvert \frac{d}{dx} \cdot D \right\rvert \cdot \Delta \Delta x = \left\lvert \frac{m \cdot g}{\left(\Delta x\right)^2} \right\rvert \cdot \Delta \Delta x = \frac{0,1 kg \cdot 9,81 \frac{m}{s^2}}{\left(0,297 m\right)^2} \cdot 0,004 m = 0,05 \frac{N}{m}
+\end{align*}
+\( \Rightarrow D = (3,30 \pm 0,05 ) \frac{N}{m}\)
+
+\subsubsection{Schwingungsdauern}
+Wird eine Feder mit einer Masse \(m\) ausgelenkt und die Schwingungsdauer \(T\) gemessen, so kann dadurch auch auf die Federkonstante \(D\) geschlossen werden.\lbrack1\rbrack{}
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|c|c|c|}
+        \hline
+        Anzahl gemessene Perioden&\(T_{ges}\)&\(T\)\\
+        \hline
+        10&\(10,9 s \pm 0,5 s\)&\(1,09 s \pm 0,05s\)\\
+        \hline
+    \end{tabular}
+    \caption{Messwerte der Federbestimmung über Schwingungsdauer}
+\end{table}
+Es gilt:
+\begin{align*}
+    T =& \frac{2\pi}{\omega_0} = 2\pi \sqrt{\frac{m}{D}}\\
+    D =& \frac{4\pi^2 m}{T^2} = \frac{4 \pi^2 \cdot 0,1 kg}{\left(1,09 s\right)^2} = 3,32 \frac{N}{m}
+\end{align*}
+Auch hier ist eine Fehlerberechnung notwendig:
+\begin{align*}
+    \Delta D = \left\lvert \frac{d}{dT} \cdot D \right\rvert \cdot \Delta T = \frac{8 \pi^2 m}{T^3} \cdot \Delta T = \frac{8 \pi^2 \cdot 0,1 kg}{\left(1,09 s\right)^3} \cdot 0,05 s = 0,3 \frac{N}{m} 
+\end{align*}
+\(\Rightarrow D = \left(3,32 \pm 0,3 \right) \frac{N}{m}\)
+
+Da aus der Messung über die Ruhelagen ein genaueres Ergebnis entstanden ist, wurde dieses für die Berechnung vorangegangener Schwingungsdauern verwendet. 
+
+\subsection{Bestimmung der Schwebungsdauer der Stimmgabeln}
+
+Wurden die beiden Stimmgabeln angeschlagen, so war zunächst keine Schwebung zu vernehmen.
+Wurde allerdings an eine der Gabeln ein kleines Gewicht angebracht, so war eine Schwebung zu hören.\\
+Grund dafür ist, dass zunächst beide Stimmgabeln mit selber Frequenzen schwingten und somit die Grundbedingungen für eine Schwebung nicht erfüllt waren. 
+Es musste deshalb zunächst die Frequenz einer Stimmgabel durch Anbringen eines Gewichtes verändert werden.
+
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/Stimmgabeln.png}
+    \caption{Schwingung der Stimmgabeln}
+\end{figure}
+Da die Messsoftware ``phyphox'' nur in der Lage war einen Zeitraum von 500 ms aufzunehmen, muss aus dieser Grafik angenommen werden, dass am rechtesten Punkt das Maximum der Schwebung erreicht ist.
+Es ergibt sich somit eine Schwebungsdauer \(T_S\) von:
+\begin{align*}
+    T_S=\left(0,5 s - 0,18 s\right) \cdot 2 = 0,64 s
+\end{align*}
+Ein konkreter Fehler kann hier nicht angegeben werden, da hier ähnlich zur Schwebungsdauer der Pendel geschätzt wurde und zusätzlich dazu noch oben genannte Näherung nötig war.
+
+Aus der Formel für die Schwebungsdauer folgt:
+\begin{align}
+    &T_S=\frac{T_{1} \cdot T_{2}}{T_{1} - T_{2}} \\
+    &\frac{1}{T_S}=\frac{1}{T_{2}}-\frac{1}{T_{1}} \\
+    &f_S=f_{2}-f_{1} \\
+    \Rightarrow&\Delta f=f_S=\frac{1}{T_S}=\frac{1}{0,64s}=1,56 Hz
+\end{align}
+Die beiden Stimmgabeln haben somit eine Frequenzdifferenz von 1,56 Hz.

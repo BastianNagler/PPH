@@ -1,0 +1,55 @@
+\section{Einführung}
+\subsection{Grundlagen / theoretischer Hintergrund}
+
+\begin{wrapfigure}{l}{0.5\textwidth}
+    \raggedright
+    \includegraphics[width=0.5\textwidth]{../Bilder/funktionsweise.jpg}
+    \caption{Funktionsweise einer Wärmepumpe}
+\end{wrapfigure}
+
+Eine Wärmepumpe wird heutzutage als effiziente Heizung in vielen Neubauten eingesetzt.
+Herkömmliche Heizungen (Öl, Pellet, etc.) nutzen Fossile (Öl) und nachwachsende (Holz) Rohstoffe zur Erzeugung von Wärme.
+Eine Wärmepumpe hingegen nutzt die Umweltwärme, welche ein nahezu unbegrenztes Reservoir an Energie darstellt, in Verbindung mit elektrischer Energie.
+Eine Wärmepumpe basiert in ihrer Funktionsweise auf dem Carnot-Prozess, welcher einen Kreisprozess darstellen soll (reversibler Prozess). 
+Damit dieser Prozess funktioniert, werden spezielle Fluide benötigt, welche notwendige Eigenschaften aufweisen und für ihr Einsatzgebiet bestimmt sind.
+In diesem Fall wird das eingesetzte komprimierbare Fluid zuerst unter Zugabe von elektrischer Energie in Gasform komprimiert, wobei das Gas eine starke Temperaturzunahme erfährt, welches dann über einen Kondensator Wärme \(T_2\) abgibt und das Gas wieder verflüssigt.
+Danach expandiert das Fluid in einem Expansionsventil, wobei dieses, aufgrund des Joule-Thomson-Effekt, stark abkühlt.\lbrack2\rbrack{}
+Zum Schluss verdampft das Fluid unter Aufnahme von Wärmeenergie/Umweltenergie \(T_1\) und der Prozess beginnt
+von vorne. Damit eine Wärmepumpe möglichst effizient eingesetzt und somit einen hohen Wirkungsgrad erzielt, werden diese charakterisiert.
+Dies erfolgt über die Leistungszahl \(\varepsilon\) bzw. COP-Wert. \lbrack1\rbrack{}
+
+\begin{align*}
+    \varepsilon = \frac{\Delta Q_2}{\Delta W}
+\end{align*}
+
+Die Leistungszahl \(\varepsilon\) setzt sich aus der abgegebenen Wärmeenergie Q2 und der aufgewandten elektrischen Leistung W zusammen.
+Theoretisch existiert eine maximale Leistungszahl \(\varepsilon_{th}\), welcher in der Praxis jedoch nie erreicht werden kann, da das komplette System nicht verlustfrei arbeiten kann.
+Der theoretische Maximalwert setzt sich nur aus den Temperaturen T1 und T2 zusammen.\lbrack1\rbrack{}
+
+\begin{align*}
+    \varepsilon_{th} = \frac{T_2}{T_2 - T_1} = \frac{T_2}{\Delta T}
+\end{align*}
+
+Aus dem theoretischen Maximalwert und der Leistungszahl lässt sich der Gesamtwirkungsgrad \(\eta \) berechnen.
+
+\begin{align*}
+    \eta = \frac{\varepsilon}{\varepsilon_{th}}
+\end{align*}
+
+Das Einsatzgebiet einer Wärmepumpe ist also stark abhängig vom Energiereservoir \(T_1\) und dem zu heizenden Raum/Reservoir \(T_2\).
+Deshalb existieren verschiedene Bauarten (Luft-Wasser, Sole-Wasser, Wasser-Wasser, etc.).
+
+\subsection{Versuchsaufbau}
+
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/versuchsaufbau.png}
+    \caption{Versuchsaufbau der Wärmepumpe}
+\end{figure}
+
+Es werden die zwei Behälter mit jeweils vier Liter deionisiertem Wasser befüllt und, nach einem Angleichen der Temperatur der beiden Eimer, die Anlage inklusive der Umwälzpumpen angeschaltet.
+Nun wird, im Abstand von 120s, die Temperatur der zwei Reservoire und die momentane elektrische Leistung abgelesen und notiert.
+Die Temperatur wird jeweils über einen Temperatursensor in den Behältern ermittelt.
+Damit eine gleichmäßige Verteilung der Temperatur im Behälter gewährleistet werden kann, wird das Wasser mit den Umwälzpumpen durchgehend umgerührt.
+Die Messung soll enden, wenn das Wasser im Kaltwasserbehälter zu gefrieren beginnt.\lbrack1\rbrack{}
+
+\newpage

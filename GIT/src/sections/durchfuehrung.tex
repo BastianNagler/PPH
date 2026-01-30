@@ -1,0 +1,213 @@
+\section{Versuchsdurchführung und Auswertung}
+\subsection{Durchführung}
+
+Der Versuch ist in drei kleinere Experimente aufgeteilt. Als erstes wird mittels dem Versuchsaufbau und einem Gitter mit gegebener Gitterkonstante 
+\(D = \frac{1}{600} \cdot 10^{-3}\), 
+die Wellenlänge des sichtbaren He-Spektrum bestimmt.
+Anschließend wird eine ermittelte Wellenlänge festgelegt und mittels dieser die Gitterkonstante \(d\), eines noch unbekannten Gitters bestimmt. 
+Abschließend wird das Spektrum der He-Entladungslampe noch mit dem Spektrometer vermessen, um einen Vergleich mit den vorher erzielten Messwerten zu ermöglichen.
+
+\subsection{Bestimmung der Wellenlängen \(\lambda\)}
+
+Wie bereits erwähnt werden im ersten Versuch die Wellenlängen des sichtbaren He-Spektrum mittels bekanntem Gitter ermittelt. 
+Dazu wird die He-Lampe mittig vor dem Kollimator platziert und dessen Blende soweit geöffnet, dass die meisten Maxima noch gut erkennbar sind. 
+Hierbei ist zu beachten, dass die Blende nicht zu weit geöffnet ist, da dies sonst die Messung verfälscht, da durch eine größere Dicke der Maxima der Winkel nicht exakt bestimmt werden kann. \\
+Nach der Justage der Messvorrichtung werden die Ablenkwinkel \(\alpha\) zu den Maxima 1.\ und 2.\ Ordnung links und rechts neben dem Hauptmaxima 0.\ Ordnung vermessen. 
+Dies dient der Genauigkeit des Versuchs.
+
+Für die Berechnung der Wellenlänge der einzelnen Maxima des Spektrums, wird zu erst der Mittelwert \(\bar{\alpha}\) gebildet.
+
+\begin{align*}
+    \bar{\alpha} = \frac{ \left(360^{\circ}-\alpha_l\right) + \alpha_r}{2}
+\end{align*}
+
+Für die Berechnung der Wellenlänge \(\lambda\) gilt \lbrack2\rbrack{}:
+
+\begin{align*}
+    & \sin(\bar{\alpha}) = n \cdot \frac{\lambda}{d} \\
+    \rightarrow & \lambda = \frac{d \cdot \sin(\bar{\alpha})}{n} 
+\end{align*}
+
+Da jedoch keine Messung fehlerunbehaftet ist, muss noch eine Betrachtung der Genauigkeit der Versuchsergebnisse folgen.
+Dazu wird eine Fehlerrechnung durchgeführt, um die Ungenauigkeit in der Bestimmung von \(\lambda\) zu ermitteln. 
+Im Versuch traten die folgenden Fehlerquellen auf:
+
+\begin{itemize}
+    \item Messungenauigkeit der Skala \(\rightarrow \Delta \alpha_{Skala} = \pm 0,1^{\circ}\) 
+    \item Ungenauigkeit der Strichstärke, durch Blendenöffnung \(\rightarrow\) Winkelfehler von \(\Delta \alpha_{Blende} = \pm 0,2^{\circ}\)
+\end{itemize}
+
+Der vorliegende Messfehler für diesen Versuch ergibt sich damit aus \(\Delta \alpha_{Skala}\) und \(\Delta \alpha_{Blende}\).
+
+\begin{align*}
+    \Delta \alpha = \Delta \alpha_{Skala} + \Delta \alpha_{Blende} = 0,1^{\circ} + 0,2^{\circ} = 0,3^{\circ}
+\end{align*}
+
+Aufgrund der Berechnung von \(\lambda\) und der vorliegenden Messungenauigkeit \(\Delta \alpha\), ergibt sich folgender Zusammenhang für die Fehlerrechnung von \(\Delta \lambda\):
+
+\begin{align*}
+    \Delta \lambda = \left| \frac{\partial \lambda}{\partial \alpha} \right| \cdot \Delta \alpha = \left| \frac{d \cdot \cos(\bar{\alpha})}{n} \right| \cdot \Delta \alpha
+\end{align*}
+
+Wichtig hierbei zu beachten, dass der Winkel \(\Delta \alpha\) vom Grad- ins Bogenmaß umgerechnet wird.
+Mit dem oben beschriebenen Vorgehen ergeben sich die Ergebnisse, wie in Tabelle 1 und 2 berechnet.
+
+\begin{table}[h!]
+    \centering
+        \begin{tabular}{lrrrrrrrrrr}
+        \toprule
+            Farbe & \(\alpha_l\) [°] & \(\alpha_r\) [°] & \(\bar{\alpha}\) [°] & \(\Delta\bar{\alpha}\) [°] & \(\lambda\) [nm] & \(\Delta\lambda\) [nm] \\
+        \midrule
+            Dunkelrot & 334{,}9 & 25{,}3 & 25{,}2 & 0{,}3 & 710 & 8 \\
+            Rot       & 336{,}2 & 23{,}8 & 23{,}8 & 0{,}3 & 673 & 8 \\
+            Gelb      & 339{,}4 & 20{,}7 & 20{,}65 & 0{,}3 & 588 & 9 \\
+            Dunkelgrün & 342{,}2 & 17{,}7 & 17{,}75 & 0{,}3 & 508 & 9 \\
+            Hellgrün  & 342{,}5 & 17{,}4 & 17{,}45 & 0{,}3 & 500 & 9 \\
+            Dunkelblau & 343{,}3 & 16{,}6 & 16{,}65 & 0{,}3 & 478 & 9 \\
+            Hellblau  & 344{,}5 & 15{,}6 & 15{,}55 & 0{,}3 & 447 & 9 \\
+            Violett   & 346{,}5 & 13{,}7 & 13{,}6 & 0{,}3 & 392 & 9 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Messwerte der 1. Ordnung}
+\end{table}
+
+\begin{table}[h!]
+    \centering
+    \begin{tabular}{lrrrrrrr}
+        \toprule
+            Farbe & \(\alpha_l\) [°] & \(\alpha_r\) [°] & \(\bar{\alpha}\) [°] & \(\Delta\bar{\alpha}\) [°] & \(\lambda\) [nm] & \(\Delta\lambda\) [nm] \\
+        \midrule
+            Rot       & 306{,}5 & 53{,}8 & 53{,}65 & 0{,}3 & 671 & 3 \\
+            Gelb      & 315     & 45{,}3 & 45{,}15 & 0{,}3 & 591 & 4 \\
+            Dunkelgrün & 322{,}8 & 37{,}3 & 37{,}25 & 0{,}3 & 504 & 4 \\
+            Hellgrün  & 323{,}6 & 36{,}4 & 36{,}4  & 0{,}3 & 495 & 4 \\
+            Dunkelblau & 325{,}4 & 34{,}6 & 34{,}6  & 0{,}3 & 473 & 4 \\
+            Hellblau  & 327{,}4 & 32{,}8 & 32{,}7  & 0{,}3 & 450 & 4 \\
+            Violett   & 332     & 27{,}6 & 27{,}8  & 0{,}3 & 389 & 4 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Messwerte der 2. Ordnung}
+\end{table}
+
+
+\subsection{Bestimmung der Gitterkonstante \(d\)}
+
+Im zweiten Versuch wird durch ähnliche Vorgehensweise, wie in Versuch 1, die Gitterkonstante eines unbekannten Gitters bestimmt.
+Dazu wird in den Versuchsaufbau das unbekannte Gitter eingebracht und eine Spektralfarbe (\(\rightarrow\) Wellenlänge) gewählt, welche gut sichtbar ist.
+Somit lassen sich die Hauptmaxima dieser gewählten Wellenlänge bestimmen und mittels der in 2.1 genannten Beziehung die Gitterkonstante \(d\) bestimmen.
+
+Für den Versuch wurde die Farbe gelb gewählt, da diese am besten sichtbar ist.
+Wieso dies der Fall ist zeigt sich in Versuch 3.
+
+Für die Berechnung von \(d\) wurde wie in Versuch 1, als erstes der Mittelwert \(\bar{\alpha}\) gebildet.
+Anschließend erfolgte die Berechnung des Winkel \(\sin(\bar{\alpha})\) im Bogenmaß, bevor dieser gegenüber der Ordnungszahl n grafisch angetragen wurde, um die Proportionalitätskonstante für den Zusammenhang zwischen Wellenlänge und Ordnungszahl zu ermitteln.
+
+Wie in Versuch 1 ist auch hier der Fehler der Messung zu ermitteln. Da der Versuchsaufbau unverändert blieb, bis auf den Gittertausch, ist der Wert für \(\Delta \alpha = 0,3^{\circ}\) gleichgeblieben.
+
+\begin{align*}
+    \Delta \sin(\alpha) = \pm \left| \sin(\bar{\alpha + \Delta \alpha}) - \sin(\bar{\alpha}) \right|
+\end{align*}
+
+Es ergeben sich die Ergebnisse, wie in Tabelle 3.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{lrrrrrr}
+        \toprule
+            \(n\) & \(\alpha_l\) [°] & \(\alpha_r\) [°] & \(\bar{\alpha}\) [°] & \(\Delta \bar{\alpha}\) [°] & \(\sin(\bar{\alpha})\) & \(\Delta \sin(\bar{\alpha})\) \\
+        \midrule
+            1 & 357{,}4 & 2{,}7  & 2{,}65  & 0{,}3 & 0{,}04623474 & 0{,}00522973 \\
+            2 & 354{,}7 & 5{,}4  & 5{,}35  & 0{,}3 & 0{,}09323948 & 0{,}00521188 \\
+            3 & 352{,}1 & 8{,}1  & 8{,}0   & 0{,}3 & 0{,}1391731  & 0{,}0051831  \\
+            4 & 349{,}4 & 10{,}8 & 10{,}7  & 0{,}3 & 0{,}1856661  & 0{,}00514238 \\
+            5 & 346{,}6 & 13{,}6 & 13{,}5  & 0{,}3 & 0{,}23344536 & 0{,}0050809  \\
+            6 & 343{,}8 & 16{,}3 & 16{,}25 & 0{,}3 & 0{,}2798201  & 0{,}00502295 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Messdaten für Versuch 2}
+\end{table}
+
+
+Trägt man nun \(\sin(\alpha)\) gegen die Ordnungszahl \(n\) der Hauptmaxima an, erhält man eine Gerade (Trendlinie) mit der Steigung \( m = \frac{\sin(\alpha)}{n}\), 
+wie in Abbildung 2 zu sehen ist.
+
+Weiterhin gilt:
+
+\begin{align*}
+    & \sin(\alpha) = n\cdot \frac{\lambda}{d} \\
+    \rightarrow & d = \lambda \cdot \frac{n}{\sin(\alpha)} 
+\end{align*}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../Bilder/sin-Ordnungszahl-Diagramm.png}
+    \caption{\(sin(\alpha)\)-Ordnungszahl-Diagramm}
+\end{figure}
+
+Für die Trendlinie gilt folgende Gleichung: 
+
+\begin{align*}
+    \sin(\alpha) = 0,0467 \cdot n - 0,0006
+\end{align*}
+
+Damit lässt sich nun der Wert für die Spaltabstand d ermitteln und somit die Gitterkonstante. Beispielrechung für n = 2:
+
+\begin{align*}
+    d &= \frac{\lambda}{m} = \frac{588 nm}{0,0467} = 12,6 \mu m \\
+    \rightarrow &= \frac{1}{d} = 79,4 \frac{1}{mm}
+\end{align*}
+
+Jedoch wird d von Messungenauigkeiten beeinflusst, sodass für die Fehlerabschätzung gilt:
+
+\begin{align*}
+    \Delta d &= \pm \left( \left| \frac{\partial d}{\partial \alpha} \cdot \Delta \alpha \right| + \left| \frac{\partial d}{\partial \lambda} \cdot \Delta \lambda \right| \right) \\
+    \Delta d &= \pm \left( \left| \frac{-n \cdot \lambda \cdot \cos(\bar{\alpha}_n)}{(\sin(\bar{\alpha}_n))^2} \cdot \Delta \alpha \right| + \left| \frac{n}{\sin(\bar{\alpha}_n)} \cdot \Delta \lambda \right| \right) \\
+    \Delta\left( \frac{1}{d} \right) &= \pm \left( \left| \frac{\cos(\overline{\alpha}_n)}{n \cdot \lambda} \cdot \Delta \alpha \right| + \left| \frac{-\sin(\overline{\alpha}_n)}{n \cdot \lambda^2} \cdot \Delta \lambda \right| \right) 
+\end{align*}
+
+\text{Für die Beispielrechnung ergibt sich folgende Messungenauigkeit:}
+
+\begin{align*}
+    \Delta d &= \pm \left( \left| \frac{-2 \cdot 588 nm \cdot \cos(5,3^\circ)}{(\sin(5,3^\circ))^2} \cdot 0,005 \right| + \left| \frac{2}{0,0932} \cdot 9 nm \right| \right) = \pm 0,9 \mu m \\
+    \Delta \left(\frac{1}{d}\right) &= \pm \left( \left| \frac{cos(0,0932)}{2 \cdot 588 nm} \cdot 0,005 \right| + \left| \frac{-sin(0,0932)}{2 \cdot \left( 588nm \right)^2} \cdot 9 nm \right| \right) = 0,006 \frac{1}{mm}
+\end{align*}
+
+\begin{align*}
+    \rightarrow \frac{1}{d} = 79,40 \pm 0,01 \frac{1}{mm}
+\end{align*}
+
+\subsection{Spektrumanalyse}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../Bilder/Spektrum.png}
+    \caption{Spektrum der He-Lampe}
+\end{figure}
+
+Mittels eines Spektrometers und der Software ``spectreLab'' wurde im dritten Versuch, das Spektrum des He-Entladelampe im Bereich von 200nm - 850nm vermessen.
+Dies ergab die folgenden Aufzeichnung:
+
+In der Grafik gut zu erkennen sind die Peaks der einzelnen Maxima, deren Wellenlänge und Intensität. 
+Die am besten sichtbarste Farbe ist gelb. 
+Es ist in der Abbildung deutlich erkennbar, dass die Intensität des Peaks der gelben Farbe am größten ist. 
+Deshalb wurde diese Farbe bzw. Wellenlänge auch in Versuch zwei gewählt um die Gitterkonstante zu bestimmen, da so die meisten und am deutlichsten sichtbaren Maxima auszuwerten waren.
+Die Auswertung der Aufnahme in Abbildung 3 durch Filtern der zugrunde liegenden Messdaten ergab folgende Wellenlängen für die einzelnen Peaks.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{lr}
+        \toprule
+            \textbf{Farbe} & \textbf{Wellenlänge [nm]} \\
+        \midrule
+            violett       & 388{,}1 \\
+            dunkel blau   & 446{,}9 \\
+            hell blau     & 471{,}9 \\
+            hell grün     & 491{,}7 \\
+            dunkel grün   & 504{,}3 \\
+            gelb          & 587{,}2 \\
+            hell rot      & 667{,}4 \\
+            dunkel rot    & 706{,}4 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Zuordnung von Farben zu Wellenlängen}
+\end{table}

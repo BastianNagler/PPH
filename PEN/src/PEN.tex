@@ -1,0 +1,111 @@
+\documentclass[12pt]{article}
+\setlength{\parindent}{0em} 	                    %Absatzeinrücken verhindern
+\setlength{\parskip}{0.5em}
+\usepackage[ngerman]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{pdflscape}
+\usepackage{tabularx}
+\usepackage{csquotes}
+\usepackage[
+	backend=biber,
+	style=ieee,
+	sorting=none,
+]{biblatex}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{bm}
+
+\graphicspath{{../Bilder/}}
+\sloppy
+
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\renewcommand{\contentsname}{Inhaltsverzeichnis}
+
+%DEFINES
+
+\def\Autor{Bastian Nagler}
+\def\Semester{Sommersemester 2025}
+\def\Titel{Praktikum Physik}
+
+\graphicspath{../Bilder/}
+
+%Bibliographie
+\addbibresource{literatur.bib}
+\ExecuteBibliographyOptions{url=true}
+
+% Seitenränder
+\geometry{margin=2.5cm}
+
+%Einrückung der Absätze
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+%leere erste Seite
+\fancypagestyle{plain}{
+  \fancyhf{} % alles löschen (Header + Footer)
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+% Kopfzeile
+\pagestyle{fancy}
+\setlength{\headheight}{24pt} % Höhe der Kopfzeile anpassen
+\fancyhead[L]{\includegraphics[width=4cm]{../Bilder/OTH_Logo_1lineB_pos_b.png}} % Bild auf der linken Seite
+\fancyhead[R]{\Titel} % Titel auf der rechten Seite
+ 
+% Fußzeile
+\fancyfoot[R]{\thepage} % Seitenzahl in der Fußzeile
+\fancyfoot[C]{} % Keine Seitenzahl in der mittleren Fußzeile
+\fancyfoot[L]{\Autor}
+\renewcommand{\footrulewidth}{0.4pt}
+
+
+\begin{document}
+	\begin{titlepage}
+		\thispagestyle{empty}
+
+			\begin{center}
+				\vspace*{\stretch{0.5}}
+				\includegraphics[width=0.5\textwidth]{../Bilder/OTHR_FakEI_Logo.png}\\
+				\vspace*{\stretch{0.25}}
+				\Huge
+				\textsc{Praktikum Physik}\\
+				\textsc{Pendel \hspace*{1pt} (PEN)}\\
+				\vspace*{\stretch{0.5}}
+                \Large
+
+		\vspace*{\stretch{2}}
+		{\renewcommand{\arraystretch}{1.5}
+		\begin{tabular}{l l}
+			Erstellt von:  & \hspace{4cm} Bastian Nagler\\
+			%Matrikelnummer:  & \hspace{4cm}\MatNr\\
+			Letzter Stand:  & \hspace{4cm} \textsc{\Semester}
+		\end{tabular}
+		}
+		\vspace*{\stretch{1}}
+
+		\end{center}
+	\end{titlepage}
+
+	\newpage
+
+	\tableofcontents
+	\newpage
+
+	%INPUTS
+
+	\include{section/einfuehrung}
+    \include{section/durchfuehrung}
+    \include{section/ergebnisse}
+    \include{section/quellen}
+
+\end{document}

@@ -1,0 +1,175 @@
+\section{Versuchsergebnisse}
+
+\subsection{\(T_{einzel}\)}
+
+\begin{table}[H]
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \raggedright
+    \begin{tabular}{|c|c|c|}
+        \hline
+        &experimentell&rechnerisch\\
+        \hline
+        \(T_{einzel}\)&\(1,980 s \pm 2ms\)&\(1,976 s \pm 6ms\)\\
+        \hline
+    \end{tabular}
+    \caption{Vergleich \(T_{einzel}\)}
+\end{table}
+Es fällt auf, dass die beiden Ergebnisse sowohl sehr nahe aneinander liegen, als auch unter Rücksichtnahme der Ungenauigkeiten sich ``überschneiden''.
+
+Des weiteren ist im Graphen auffällig, dass das andere Pendel, welches eigentlich nicht ausgelenkt wurde, ebenfalls schwingt.
+Dies leigt an der Aufhängung der beiden Pendel. Da beide Pendel fest miteinander verbunden sind, ist eine Energieübertragung zwischen den beiden Pendeln möglich.
+
+\subsection{\(T_{gl}\)}
+
+\begin{table}[H]
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \raggedright
+    \begin{tabular}{|c|c|c|}
+        \hline
+        &experimentell&rechnerisch\\
+        \hline
+        \(T_{gl}\)&\(1,973 s \pm 2ms\)&\(1,976 s \pm 6ms\)\\
+        \hline
+    \end{tabular}
+    \caption{Vergleich \(T_{gl}\)}
+\end{table}
+Es fällt auf, dass die beiden Ergebnisse sowohl sehr nahe aneinander liegen, als auch unter Rücksichtnahme der Ungenauigkeiten sich ``überschneiden''.\\
+Ein Teil der Fehler liegt hier auch in der ungenauen Erzeugung der Schwingung, da beide Pendel nur ungefähr gleich ausgelenkt werden und auch nur ungefähr zum selben Zeitpunkt losgelassen werden, wodurch ein genaues Ergebnis quasi vollständig auszuschließen ist.
+
+\subsection{\(T_{geg}\)}
+
+\begin{table}[H]
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \raggedright
+    \begin{tabular}{|c|c|c|}
+        \hline
+        L&experimentell&rechnerisch\\
+        \hline
+        200 mm&\(1,945 s \pm 2ms\)&\(1,95 s \pm 0,15s\)\\
+        400 mm&\(1,862 s \pm 2ms\)&\(1,88 s \pm 0,15s\)\\
+        600 mm&\(1,763 s \pm 2ms\)&\(1,8 s \pm 0,1s\)\\
+        800 mm&\(1,654 s \pm 2ms\)&\(1,6 s \pm 0,1s\)\\
+        \hline
+    \end{tabular}
+    \caption{Vergleich \(T_{geg}\)}
+\end{table}
+Es fällt auf, dass die beiden Ergebnisse sowohl sehr nahe aneinander liegen, als auch unter Rücksichtnahme der Ungenauigkeiten sich ``überschneiden''.\\
+Ein Teil der Fehler liegt hier auch in der ungenauen Erzeugung der Schwingung, da beide Pendel nur ungefähr gleich ausgelenkt werden und auch nur ungefähr zum selben Zeitpunkt losgelassen werden, wodurch ein genaues Ergebnis quasi vollständig auszuschließen ist.
+Außerdem wirkt sich hier die ungenaue Bestimmung der Federkonstanten D stark auf die Fehlerberechnung aus, wodurch der Fehler der Ergebnisse im Vergleich zu \(T_{gl}\) groß ist.\\
+Des weiteren ist hier vor allem bei höherem Kopplungsgrad, also bei höherem L, eine Schwebung zu beobachten, welche die Schwingungsdauer beeinflusst. Dies liegt an den ungenauen Anfangsbedingungen der Schwingung.
+
+\subsection{\(T_S\)}
+
+\begin{table}[H]
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \raggedright
+    \begin{tabular}{|c|c|c|}
+        \hline
+        L&experimentell&rechnerisch\\
+        \hline
+        200 mm&\(127,43s\)&\(150 s \pm 900s\)\\
+        400 mm&\(35,88s\)&\(39 s \pm 45s\)\\
+        600 mm&\(16,94s\)&\(20 s \pm 14s\)\\
+        800 mm&\(9,90s\)&\(8 s \pm 3s\)\\
+        \hline
+    \end{tabular}
+    \caption{Vergleich \(T_{S}\)}
+\end{table}
+Hier ist ein Vergleich eher schwierig, denn wie bereits in 3.1.4 beschrieben, ist die Messung sehr ungenau, da nur geschätzt werden kann, wann die Schwebung eine Null- bzw. Extremstelle erreicht.\\
+Außerdem ist das rechnerische Ergebnis hier ebenfalls sehr ungenau, da durch die Fehlerfortpflanzung der Schwingungsdauer \(T_{gl}\) und \(T_{geg}\) auch die Schwebungsdauer \(T_S\) sehr ungenau wird.
+
+Nur für L = 800 mm ist das Ergebnis relativ genau, da hier die Schwebung sehr stark ausgeprägt ist und die Schwingungsdauer \(T_{gl}\) und \(T_{geg}\) sehr genau bestimmt werden können.\\
+Hier decken sich das experimentelle und rechnerische Ergebnis relativ gut.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../Bilder/TS.png}
+    \caption{\(T_S - L\) Diagramm}
+\end{figure}
+In diesem Diagramm wird die potenzielle Abnahme der Schwingungsdauer deutlich.
+Die Verschiebung der Graphen ist auf die ungenaue Bestimmung der Federkonstante zurückzuführen.
+Die Überschneidung der Graphen zwischen L = 600 mm und L = 800 mm liegt an den Messungenauigkeiten, welche hier größer sind als der Abstand zwischen den Graphen, wodurch eine Schnittstelle entsteht.
+
+Die über die Zeit abnehmende Amplitude ist auf Reibungsverluste innerhalb der Kopplungsfeder zurückzuführen, wodurch der Schwingung Energie entzogen wird.
+
+\subsection{\(T_{II}\)}
+
+\begin{table}[H]
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \raggedright
+    \begin{tabular}{|c|c|c|}
+        \hline
+        L&experimentell&rechnerisch\\
+        \hline
+        200 mm&\(1,960 s \pm 2ms\)&\(1,96 s \pm 40 ms\)\\
+        400 mm&\(1,920 s \pm 2ms\)&\(1,93 s \pm 30 ms\)\\
+        600 mm&\(1,766 s \pm 2ms\)&\(1,88 s \pm 30 ms\)\\
+        800 mm&\(1,706 s \pm 2ms\)&\(1,77 s \pm 40 ms\)\\
+        \hline
+    \end{tabular}
+    \caption{Vergleich \(T_{II}\)}
+\end{table}
+Hier ist ein Vergleich wieder möglich, da die Schwingungsdauer \(T_{II}\) relativ genau bestimmt werden kann.\\
+Während die Werte der ersten beiden L sehr nah beieinander liegen, ist der Unterschied bei den letzteren Werten sehr groß.\\
+Dies lässt sich zu einem auf die Näherung der Formel zur Realität zurückführen, zum anderen führt eine stärkere Kopplung in der Realität schneller zu Energieverlusten durch Reibung, welche in der Formel nicht berücksichtigt werden.
+
+\subsection{Kopplungsgrad}
+
+\begin{table}[H]
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \raggedright
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        L&statisch&dynamisch rechnerisch&dynamisch experimentell\\
+        \hline
+        200 mm&\(0,014 \pm 0,001\)&\(0,01 \pm 0,08\)&\(0,016 \pm 0,003\)\\
+        400 mm&\(0,053 \pm 0,003\)&\(0,05 \pm 0,09\)&\(0,059 \pm 0,003\)\\
+        600 mm&\(0,111 \pm 0,004\)&\(0,09 \pm 0,06\)&\(0,114 \pm 0,003\)\\
+        800 mm&\(0,182 \pm 0,005\)&\(0,21 \pm 0,07\)&\(0,176 \pm 0,003\)\\
+        \hline
+    \end{tabular}
+    \caption{Vergleich Kopplungsgrad}
+\end{table}
+Die beiden mathematischen Bestimmungen liegen aufgrund der sehr hohen Ungenauigkeit des berechneten \(T_{geg}\) sehr weit auseinander.
+Der statische und der experimentell bestimmte Kopplungsgrad stimmen unter Berücksichtugung der Fehler überein.
+Somit stellen die Berechnungen des statischen Kopplungsgrad ein gutes Abbild der Realität dar.
+
+\subsection{Federkonstante}
+
+\begin{table}[H]
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \raggedright
+    \begin{tabular}{|c|c|c|}
+        \hline
+        &Ruhelagen&Schwingungsdauer\\
+        \hline
+        \(D\)&\(3,30 \frac{N}{m} \pm 0,05 \frac{N}{m}\)&\(3,32 \frac{N}{m} \pm 0,3 \frac{N}{m}\)\\
+        \hline
+    \end{tabular}
+    \caption{Vergleich Federkonstante}
+\end{table}
+Vergleicht man die Fehler der beiden Methoden, so fällt auf, dass über die Ruhelagen eine sehr viel genauere Bestimmung der Federkonstante möglich ist.
+Dies ist auf die sehr ungenaue Zeitmessung der Schwingungsdauer zurückzuführen, da dies nur über eine Stoppuhr gemessen wurde.
+
+\subsection{Aufgabe 7, Änderung der Anfangsbedingungen}
+
+\subsubsection{7a}
+
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/7a.png}
+    \caption{Diagramm zu Aufgabe 7a}
+\end{figure}
+Es fällt auf, dass hier zwar eine Schwebung entsteht, allerdings erreicht die Schwebungsamplitude hier nie Null. Es entsteht somit keine saubere Schwebung.
+
+\subsubsection{7b}
+
+\begin{figure}[H]
+    \includegraphics[width=\textwidth]{../Bilder/7b.png}
+    \caption{Diagramm zu Aufgabe 7b}
+\end{figure}
+Hier lässt sich das selbe wie bei Aufgabe 7a beobachten.
+
+\subsection{Stimmgabeln}
+
+Die Messergebnisse aus ``phyphox'' liefern, dass die beiden Stimmgabeln eine Frequenzdifferenz von 1,56 HZ haben.\\
+Dieses Ergebnis ist plausibel, da bei genauem Hinhören eine leichte Frequenzdifferenz zu hören war.

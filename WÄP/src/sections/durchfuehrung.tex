@@ -1,0 +1,108 @@
+\section{Bestimmung der gesuchten Größen}
+
+Die Berechnung der Effektivität erfolgt alle 120s für den momentanen Zeitpunkt.
+In diesem Fall macht die Berechnung des Mittelwertes keinen Sinn, da sich der Wirkungsgrad/Leistungszahl/theor. Leistungszahl je nach Temperaturdifferenz stark ändert.
+
+Einheiten:\\
+\(c_{Wasser} = 4,19 \cdot 10^3 \frac{W \cdot s}{kg \cdot K}\)\\
+m = Masse in [kg]\\
+P = Leistung in [W]\\
+t = Zeitintervall zwischen den einzelnen Messungen \(\Delta t\) = 120 s\\
+
+Aus Gründen der Übersichtlichkeit werden die Einheiten bei folgenden Berechnungen nicht angegeben.
+
+Berechnung der Leistungszahl \(\varepsilon\)
+    \begin{align*}
+        \varepsilon = \frac{\Delta Q_2}{\Delta W} = \frac{c \cdot m \cdot \Delta T_2}{P \cdot \Delta t} = \frac{c \cdot m}{P} \cdot \frac{\Delta T_2}{\Delta t}
+    \end{align*}
+Berechnung der theoretischen Leistungszahl \(\varepsilon_{th}\)
+    \begin{align*}
+        \varepsilon_{th} = \frac{T_2}{T_2 - T_1} = \frac{T_2}{\Delta T}
+    \end{align*}
+Aus der Leistungszahl \(\varepsilon\) und der theoretisch maximalen Leistungszahl \(\varepsilon_{th}\) ergibt sich der Wirkungsgrad \(\eta\):
+    \begin{align*}
+        \eta = \frac{\varepsilon}{\varepsilon_{th}}
+    \end{align*}
+Beispiel für die erste Leistungszahl \(\varepsilon\):
+    \begin{align*}
+        \varepsilon = \frac{c \cdot m}{P} \cdot \frac{\Delta T_2}{\Delta t} = \frac{4190 \cdot 4}{133} \cdot \frac{295,5 - 292,4}{120} = 3,26
+    \end{align*}
+Beispiel für die erste theoretische Leistungszahl \(\varepsilon_{th}\):
+    \begin{align*}
+        \varepsilon_{th} = \frac{T_2}{T_2 - T_1} = \frac{295,5}{295,5 - 291} = 65,67
+    \end{align*}
+Beispiel für den ersten Wirkungsgrad \(\eta\):
+    \begin{align*}
+        \eta = \frac{\varepsilon}{\varepsilon_{th}} = \frac{3,26}{65,67} = 5,0 \%
+    \end{align*}
+
+Da es sich bei allen Berechnungen um indirekte Messungen handelt, ist eine Fehlerfortpflanzungsberechnung notwendig.
+
+Fehlerfortpflanzung für \(\varepsilon\):
+    \begin{align*}
+        &\Delta \varepsilon = \left\lvert \frac{d}{dm} \cdot \varepsilon \right\rvert \delta m + \left\lvert \frac{d}{dP} \cdot \varepsilon \right\rvert \delta P + \left\lvert \frac{d}{dT_2} \cdot \varepsilon \right\rvert \delta \Delta T_2 + \left\lvert \frac{d}{dt} \cdot \varepsilon \right\rvert \delta \Delta t = \\
+        =& \frac{c}{P} \cdot \frac{\Delta T_2}{\Delta t} \cdot \delta m + \frac{c \cdot m}{P^2} \cdot \frac{\Delta T_2}{\Delta t} \cdot \delta P + \frac{c \cdot m}{P} \cdot \frac{1}{\Delta t} \cdot 2 \cdot \delta T_2 + \frac{c \cdot m}{P} \cdot \frac{\Delta T_2}{\Delta t^2} \cdot 2 \cdot \delta t
+    \end{align*}
+Analog für die theoretische Leistungszahl \(\varepsilon_{th}\):
+    \begin{align*}
+        &\Delta \varepsilon_{th} = \left\lvert \frac{d}{dT_2} \cdot \varepsilon_{th} \right\rvert \delta T_2 + \left\lvert \frac{d}{dT_1} \cdot \varepsilon_{th} \right\rvert \delta T_1 = \frac{T_1}{\left( T_2 - T_1\right){}^2} \cdot \delta T_2 + \frac{T_2}{\left(T_2 - T_1\right){}^2} \cdot \delta T_1
+    \end{align*}
+Analog für den Wirkungsgrad \(\eta\):
+    \begin{align*}
+        &\Delta \eta = \left\lvert \frac{d}{d\varepsilon} \cdot \eta \right\rvert \delta \varepsilon + \left\lvert \frac{d}{d\varepsilon_{th}} \cdot \eta \right\rvert \delta \varepsilon_{th} = \frac{1}{\varepsilon_{th}} \cdot \delta \varepsilon + \frac{\varepsilon}{\varepsilon_{th}^2} \cdot \delta \varepsilon_{th}
+    \end{align*}
+
+Beispiel für erstes \(\varepsilon\):
+    \begin{align*}
+        \varepsilon = \frac{4190}{133} \cdot \frac{3,1}{120} \cdot 0,1 + \frac{4190 \cdot 4}{133^2} \cdot \frac{3,1}{120} \cdot 0,1 + \frac{4190 \cdot 4}{133} \cdot \frac{1}{120} \cdot 0,2 + \frac{4190 \cdot 4}{133} \cdot \frac{3,1}{120^2} \cdot 6 = 0,5
+    \end{align*}
+Beispiel für erstes \(\varepsilon_{th}\):
+    \begin{align*}
+        \varepsilon_{th} = \frac{291}{\left(295,5 - 291\right){}^2} \cdot 0,1 + \frac{295,5}{\left(295,5 - 291\right){}^2} \cdot 0,1 = 3
+    \end{align*}
+Beispiel für erstes \(\eta\):
+    \begin{align*}
+        \eta = \frac{1}{65,67} \cdot 0,5 + \frac{3,26}{65,67^2} \cdot 3 = 0,01
+    \end{align*}
+
+\begin{landscape}
+    \begin{table}[htbp]
+        \centering
+        \renewcommand{\arraystretch}{1.2}
+        \resizebox{\linewidth}{!}{
+        \begin{tabular}{|l|*{21}{r}|}
+        \hline
+        \textbf{Größe} & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} & \textbf{13} & \textbf{14} & \textbf{15} & \textbf{16} & \textbf{17} & \textbf{18} & \textbf{19} & \textbf{20} \\
+        \hline
+        t [min]     & 0  & 2  & 4  & 6  & 8  & 10 & 12 & 14 & 16 & 18 & 20 & 22 & 24 & 26 & 28 & 30 & 32 & 34 & 36 & 38 & 40 \\
+        T1 [K]      & 292.4 & 291 & 288.9 & 286.8 & 284.8 & 283.1 & 281.6 & 280.2 & 279 & 277.8 & 276.9 & 276 & 275.3 & 274.6 & 274 & 273.5 & 272.9 & 272.5 & 272.3 & 273.7 & 273.7 \\
+        T2 [K]      & 292.4 & 295.5 & 298.5 & 301.4 & 304.2 & 306.6 & 308.7 & 310.7 & 312.3 & 314 & 315.5 & 316.8 & 318.1 & 319.2 & 320 & 321.2 & 321.5 & 322.9 & 323.7 & 324.6 & 324.4 \\
+        P [W]       & 0 & 133 & 139.2 & 144 & 144.5 & 129.3 & 128.7 & 129.9 & 132.1 & 132 & 128.3 & 126 & 124.5 & 125.9 & 126.4 & 125.5 & 125 & 123.1 & 124.8 & 128.7 & 0.5 \\
+        \(\varepsilon\) & 3.3 & 3.0 & 2.8 & 2.7 & 2.6 & 2.3 & 2.2 & 2.1 & 1.8 & 1.7 & 1.6 & 1.4 & 1.4 & 1.2 & 1.2 & 1.1 & 1.0 & 0.9 & 0.9 & 1.0 & 1.0 \\
+        \(\varepsilon_\text{th}\) & 65.67 & 31.1 & 20.6 & 15.7 & 13.0 & 11.35 & 10.19 & 9.31 & 9.35 & 8.67 & 8.36 & 7.78 & 7.43 & 7.16 & 6.93 & 6.73 & 6.55 & 6.41 & 6.47 & 6.38 & 6.38 \\
+        \(\eta\)      & 0.05 & 0.10 & 0.14 & 0.17 & 0.20 & 0.20 & 0.21 & 0.23 & 0.19 & 0.20 & 0.20 & 0.20 & 0.19 & 0.16 & 0.17 & 0.17 & 0.16 & 0.14 & 0.14 & 0.15 & 0.15 \\
+        \(\delta\varepsilon\) & 0.5 & 0.5 & 0.4 & 0.4 & 0.5 & 0.3 & 0.4 & 0.4 & 0.4 & 0.4 & 0.4 & 0.4 & 0.4 & 0.3 & 0.4 & 0.4 & 0.3 & 0.4 & 0.4 & 0.3 & 0.3 \\
+        \(\delta\varepsilon_\text{th}\) & 3.0 & 0.7 & 0.6 & 0.2 & 0.1 & 0.08 & 0.09 & 0.08 & 0.05 & 0.05 & 0.05 & 0.04 & 0.03 & 0.03 & 0.03 & 0.03 & 0.03 & 0.03 & 0.02 & 0.03 & 0.03 \\
+        \(\delta\eta\) & 0.01 & 0.02 & 0.03 & 0.03 & 0.04 & 0.03 & 0.04 & 0.04 & 0.05 & 0.05 & 0.05 & 0.04 & 0.06 & 0.05 & 0.06 & 0.06 & 0.06 & 0.04 & 0.04 & 0.06 & 0.05 \\
+        \hline
+        \end{tabular}
+        }
+        \caption{Messwerte, Ergebnisse und Fehler}
+    \end{table}
+
+    \begin{table}[H]
+        \captionsetup{justification=raggedright,singlelinecheck=false}
+        \raggedright
+        \begin{tabular}{|l l|r|}
+            \hline
+            Masse:&\(\delta m\)&\(\pm 0,1kg\)\\
+            Leistung:&\(\delta P\)&\(\pm 0,1W\)\\
+            Temperatur:&\(\delta T\)&\(\pm 0,1K\)\\
+            Zeit:&\(\delta t\)&\(\pm 3s\)\\
+            \hline
+        \end{tabular}
+        \caption{Messunsicherheiten}
+    \end{table}    
+\end{landscape}
+
+\newpage
